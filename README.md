@@ -1,0 +1,37 @@
+![Radiata Stories em português do Brasil](imagens/topo.png)
+
+*Radiata Stories* de PlayStation 2, com textos e legendas em português do Brasil. As vozes são as originais.
+
+**Tradução por [@GuhClemente](https://youtube.com/@GuhClemente)**
+
+> **Em andamento, ainda sem download.** Quando sair, ele aparece nesta página.
+
+| ![](imagens/tela1.png) | ![](imagens/tela2.png) | ![](imagens/tela3.png) |
+|---|---|---|
+
+## O que já está pronto
+
+- Todos os textos, revisados duas vezes e com acentos
+- Imagens da abertura
+- Legendas no prólogo e no epílogo
+
+## O que falta
+
+- Testar o vídeo do prólogo dentro do jogo
+- Resolver uma falha investigada na primeira batalha
+- Montar o patch para baixar
+
+Quer acompanhar ou ajudar a testar? [Escreva aqui](https://github.com/GuhClemente/Radiata-Stories-PS2-PTBR/issues).
+
+## Outros jogos
+
+Todas as traduções estão na [central de jogos em português](https://github.com/GuhClemente/Traducoes-PTBR).
+
+## Créditos e avisos
+
+- Tradução: [@GuhClemente](https://youtube.com/@GuhClemente)
+- Teste do vídeo do epílogo: **@ChibiQuest**.
+- Projeto de fã, grátis e sem fins comerciais. *Radiata Stories*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
+- O jogo não vem junto e não será distribuído aqui.
+
+Do mesmo autor: [Karamelo Emulador](https://karamelo-emu.com), grátis.
