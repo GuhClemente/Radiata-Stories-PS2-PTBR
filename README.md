@@ -8,6 +8,8 @@
 
 > **Em andamento, ainda sem download.** Quando sair, ele aparece nesta página.
 
+**Versão do jogo:** a tradução está sendo feita na **americana (USA)** de PlayStation 2, `SLUS-21262`. Os códigos para conferir a sua cópia entram aqui junto com o patch.
+
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) | ![](imagens/tela3.png) |
 |---|---|---|
 
