@@ -33,7 +33,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 
 - Tradução: [@GuhClemente](https://youtube.com/@GuhClemente)
 - Teste do vídeo do epílogo: **@ChibiQuest**.
-- Agradecimento especial a [**@ChibiQuest**](https://www.youtube.com/@ChibiQuest), que ajuda na divulgação.
+- **Agradecimento especial** à Faith, do canal [**Chibi Quest**](https://www.youtube.com/@ChibiQuest). Ela tem um excelente canal sobre RPG, com histórias das franquias, curiosidades, entrevistas e lives, e ajuda a divulgar projetos como o nosso. Vale muito a pena conhecer e se inscrever!
 - **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/Radiata-Stories-PS2-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *Radiata Stories*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 - O jogo não vem junto e não será distribuído aqui.
